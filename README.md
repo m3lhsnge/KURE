@@ -1,4 +1,4 @@
-# ELLE DONEN KURE
+#Mouse ile sürükleyerek döndürülebilen küp.
 
 >*OOP kuralları kullanılarak yapıldığından istenilen geometrik şekle göre manipüle edilebilir.*
 
