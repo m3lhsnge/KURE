@@ -1,4 +1,4 @@
-#Mouse ile sürükleyerek döndürülebilen küp.
+Mouse ile sürüklenerek döndürülebilen küp.
 
 >*OOP kuralları kullanılarak yapıldığından istenilen geometrik şekle göre manipüle edilebilir.*
 
